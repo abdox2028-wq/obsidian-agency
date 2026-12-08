@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Obsidian | خدمات Web Development وتصميم مواقع للأنشطة التجارية في مصر</title>
+  <meta name="description" content="وكالة Obsidian لخدمات Web Development وبناء مواقع سريعة بأسلوب Mobile-First وResponsive Design للشركات الصغيرة والمتوسطة والكافيهات والأنشطة التجارية في جميع محافظات مصر.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#09090B">
+  <link rel="canonical" href="https://abdox2028-wq.github.io/obsidian-agency/">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- Open Graph / Twitter / Local SEO -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Obsidian">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:url" content="https://abdox2028-wq.github.io/obsidian-agency/">
+  <meta property="og:title" content="Obsidian | خدمات Web Development للأنشطة التجارية في مصر">
+  <meta property="og:description" content="تصميم مواقع إلكترونية سريعة بأسلوب Mobile-First وResponsive Design للشركات والكافيهات والأنشطة التجارية في مصر.">
+  <meta property="og:image" content="https://abdox2028-wq.github.io/obsidian-agency/images/portfolio/wust-el-balad-home.jpg">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="1000">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Structured Data (Confirmed Facts Only) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Obsidian",
+    "url": "https://abdox2028-wq.github.io/obsidian-agency/",
+    "telephone": "+201551205766",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Egypt"
+    },
+    "knowsLanguage": ["ar", "en"]
+  }
+  </script>
+
+  <!-- Google Fonts: Readex Pro (AR) & Plus Jakarta Sans (EN) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a href="#top" id="skip-link" class="skip-link">تخطى إلى المحتوى الرئيسي</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="Obsidian">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Obsidian</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Main Navigation">
+        <a href="#top" class="is-active" data-nav="home">الرئيسية</a>
+        <a href="services.html" data-nav="services">الخدمات</a>
+        <a href="#portfolio" data-nav="portfolio">Portfolio</a>
+        <a href="pricing.html" data-nav="pricing">الباقات</a>
+        <a href="#workflow" data-nav="workflow">طريقة العمل</a>
+        <a href="#faq" data-nav="faq">الأسئلة الشائعة</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="lang-switcher" class="lang-switcher" aria-label="Switch to English">EN</button>
+        <a href="https://wa.me/201551205766?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20Obsidian%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A5%D9%86%D8%B4%D8%A7%D8%A1%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%20%D9%84%D9%86%D8%B4%D8%A7%D8%B7%D9%8A." target="_blank" rel="noopener noreferrer" id="header-cta-desktop" class="btn btn-primary header-cta-desktop js-start-project">ابدأ مشروعك</a>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="nav-mobile">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation -->
+  <nav id="nav-mobile" class="nav-mobile" aria-label="Mobile Navigation">
+    <a href="#top" class="nav-link" data-nav="home">الرئيسية</a>
+    <a href="services.html" class="nav-link" data-nav="services">الخدمات</a>
+    <a href="#portfolio" class="nav-link" data-nav="portfolio">Portfolio</a>
+    <a href="pricing.html" class="nav-link" data-nav="pricing">الباقات</a>
+    <a href="#workflow" class="nav-link" data-nav="workflow">طريقة العمل</a>
+    <a href="#faq" class="nav-link" data-nav="faq">الأسئلة الشائعة</a>
+    <div class="mobile-cta-wrap">
+      <a href="https://wa.me/201551205766?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20Obsidian%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A5%D9%86%D8%B4%D8%A7%D8%A1%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%20%D9%84%D9%86%D8%B4%D8%A7%D8%B7%D9%8A." target="_blank" rel="noopener noreferrer" id="mobile-cta-btn" class="btn btn-primary btn-full js-start-project">ابدأ مشروعك عبر WhatsApp</a>
+    </div>
+  </nav>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span id="hero-badge" class="hero-badge">حلول Web Development للأنشطة التجارية في مصر</span>
+          <h1 id="hero-title" class="hero-title">نصمم مواقع إلكترونية عملية تساعد نشاطك على <span class="highlight">النمو والوصول لعملائك</span></h1>
+          <p id="hero-description" class="hero-description">فريق تطوير رقمي يركز على تقديم UI/UX واضح وResponsive Design سريع ومتوافق مع الهاتف للشركات الصغيرة والمتوسطة، الكافيهات والمطاعم، والأنشطة التجارية المحلية.</p>
+          <div class="hero-actions">
+            <a id="hero-primary-cta" href="https://wa.me/201551205766?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20Obsidian%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A5%D9%86%D8%B4%D8%A7%D8%A1%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%20%D9%84%D9%86%D8%B4%D8%A7%D8%B7%D9%8A." target="_blank" rel="noopener noreferrer" class="btn btn-primary">ابدأ مشروعك</a>
+            <a id="hero-secondary-cta" href="#portfolio" class="btn btn-outline-dark">شاهد الـ Portfolio</a>
+          </div>
+          <div class="hero-meta">
+            <span id="hero-location-scope">نخدم جميع محافظات مصر</span>
+            <span id="hero-meta-mobile">تصميم Mobile-First</span>
+            <span id="hero-meta-pricing">أسعار واضحة ومبدئية</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <span id="services-eyebrow" class="section-eyebrow">خدماتنا</span>
+          <h2 id="services-title" class="section-title">حلول رقمية عملية مصممة لاحتياج نشاطك</h2>
+          <p id="services-subtitle" class="section-subtitle">نعرض بوضوح الخدمات المتاحة للبدء فوراً، والخدمات المخصصة التي تتطلب تحليل متطلبات قبل التنفيذ.</p>
+        </div>
+        <div id="services-grid" class="services-grid">
+          <article class="service-card">
+            <div class="service-top"><span class="service-number">01</span><span class="status-badge status-available">متاحة للبدء</span></div>
+            <div><h3 class="service-title font-en">Business Websites</h3><span class="service-title-en">مواقع الشركات والأنشطة التجارية</span></div>
+            <p class="service-desc">نطور Business Websites احترافية تعرض هوية نشاطك التجاري وخدماتك بوضوح لتسهيل وصول العملاء إليك.</p>
+            <div class="service-footer"><a href="services.html" class="btn btn-outline-light btn-full">تفاصيل الخدمات</a></div>
+          </article>
+          <article class="service-card">
+            <div class="service-top"><span class="service-number">02</span><span class="status-badge status-available">متاحة للبدء</span></div>
+            <div><h3 class="service-title font-en">Restaurant &amp; Cafe Websites</h3><span class="service-title-en">مواقع الكافيهات والمطاعم</span></div>
+            <p class="service-desc">مواقع ومنيوهات إلكترونية سريعة التصفح بأسلوب Mobile-First، تسهّل على الزبائن استعراض الأصناف والأسعار والموقع الجغرافي.</p>
+            <div class="service-footer"><a href="services.html" class="btn btn-outline-light btn-full">تفاصيل الخدمات</a></div>
+          </article>
+          <article class="service-card">
+            <div class="service-top"><span class="service-number">03</span><span class="status-badge status-available">متاحة للبدء</span></div>
+            <div><h3 class="service-title font-en">Landing Pages</h3><span class="service-title-en">صفحات الهبوط التسويقية</span></div>
+            <p class="service-desc">نصمم Landing Pages احترافية تساعد نشاطك التجاري على جذب العملاء وتحقيق أهدافه.</p>
+            <div class="service-footer"><a href="services.html" class="btn btn-outline-light btn-full">تفاصيل الخدمات</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span id="portfolio-eyebrow" class="section-eyebrow">Portfolio</span>
+          <h2 id="portfolio-title" class="section-title">مشروع حقيقي منشور ويعمل على أرض الواقع</h2>
+          <p id="portfolio-subtitle" class="section-subtitle">يمكنك استعراض لقطات حقيقية من المشروع ومعاينة الرابط المباشر بنفسك على هاتفك.</p>
+        </div>
+        <div id="portfolio-container">
+          <article class="portfolio-card">
+            <div class="portfolio-gallery">
+              <div class="portfolio-main-frame">
+                <div class="carousel-viewport">
+                  <div class="carousel-slide is-current">
+                    <picture>
+                      <source srcset="images/portfolio/wust-el-balad-home.webp" type="image/webp">
+                      <img src="images/portfolio/wust-el-balad-home.jpg" alt="الواجهة الرئيسية لموقع كافيه وسط البلد" loading="lazy">
+                    </picture>
+                  </div>
+                </div>
+              </div>
+              <p class="portfolio-caption">الواجهة الرئيسية</p>
+            </div>
+            <div class="portfolio-details">
+              <div class="portfolio-meta-top">
+                <span class="status-badge status-available">مشروع مكتمل (Live)</span>
+                <span class="portfolio-category">كافيهات ومطاعم</span>
+              </div>
+              <h3 class="portfolio-title">كافيه وسط البلد</h3>
+              <div class="portfolio-block">
+                <h4>الهدف</h4>
+                <p>توفير موقع إلكتروني ومنيو رقمي سريع الاستجابة بأسلوب Mobile-First لـ كافيه وسط البلد في عابدين، يتيح للزبائن تصفح المشروبات والأسعار والوصول للمكان بسهولة.</p>
+              </div>
+              <div class="portfolio-actions">
+                <a href="https://abdox2028-wq.github.io/wust-el-balad-cafe/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">معاينة الموقع الحي</a>
+                <a href="https://wa.me/201551205766?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20Obsidian%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A5%D9%86%D8%B4%D8%A7%D8%A1%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%20%D9%84%D9%86%D8%B4%D8%A7%D8%B7%D9%8A." target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">اطلب موقعاً مشابهاً</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <span id="pricing-eyebrow" class="section-eyebrow">الباقات والأسعار</span>
+          <h2 id="pricing-title" class="section-title">باقات افتتاحية واضحة بدون بنود مخفية</h2>
+          <p id="pricing-subtitle" class="section-subtitle">اختر النقطة الأنسب لنشاطك، ونحدد التفاصيل النهائية معاً قبل البدء.</p>
+        </div>
+        <p id="pricing-disclaimer" class="pricing-disclaimer">جميع الأسعار المذكورة مبدئية وقابلة للتعديل حسب متطلبات المشروع، كما أن Domain وHosting والخدمات الخارجية غير مشمولة ما لم يُتفق على خلاف ذلك.</p>
+        <div id="pricing-grid" class="pricing-grid">
+          <article class="pricing-card">
+            <div><h3 class="plan-name-en">Starter</h3><span class="plan-name-ar">الباقة التأسيسية</span></div>
+            <div class="plan-price-wrap"><span class="plan-price">3,000</span><span class="plan-currency">EGP</span><span class="plan-note">سعر مبدئي</span></div>
+            <p class="service-desc">مناسبة للأنشطة التي تحتاج تواجداً رقمياً سريعاً وواضحاً على الهاتف.</p>
+            <a href="pricing.html" class="btn btn-dark btn-full">تفاصيل الباقات</a>
+          </article>
+          <article class="pricing-card is-featured">
+            <span class="plan-badge">الأكثر ملاءمة للأنشطة</span>
+            <div><h3 class="plan-name-en">Business</h3><span class="plan-name-ar">باقة الأعمال</span></div>
+            <div class="plan-price-wrap"><span class="plan-price">5,000</span><span class="plan-currency">EGP</span><span class="plan-note">سعر مبدئي</span></div>
+            <p class="service-desc">مناسبة للشركات والمشاريع التي تحتاج موقعاً متعدد الصفحات يعرض خدماتها والـ Portfolio بتفصيل.</p>
+            <a href="pricing.html" class="btn btn-primary btn-full">تفاصيل الباقات</a>
+          </article>
+          <article class="pricing-card">
+            <div><h3 class="plan-name-en">Custom Booking Systems</h3><span class="plan-name-ar">باقة أنظمة الحجز المخصصة</span></div>
+            <div class="plan-price-wrap"><span class="plan-price">يبدأ من 8,000</span><span class="plan-currency">EGP</span><span class="plan-note">بعد دراسة المتطلبات</span></div>
+            <p class="service-desc">حل مخصص للأنشطة التي تحتاج Booking Systems لإدارة المواعيد وفق متطلبات فنية محددة.</p>
+            <a href="pricing.html" class="btn btn-dark btn-full">تفاصيل الباقات</a>
+          </article>
+        </div>
+        <div id="maintenance-box" class="maintenance-box">
+          <div class="maintenance-header">
+            <h3 class="font-en">Website Maintenance (الصيانة الشهرية)</h3>
+            <span class="maintenance-price">تبدأ من 500 EGP شهرياً</span>
+          </div>
+          <p class="service-desc">تُحدد التكلفة النهائية حسب حجم التعديلات الشهرية المطلوبة (تحديث أسعار، إضافة صور، تعديل نصوص، ومراجعة استقرار الموقع).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workflow Section -->
+    <section id="workflow" class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span id="workflow-eyebrow" class="section-eyebrow">كيف نعمل</span>
+          <h2 id="workflow-title" class="section-title">أربع خطوات واضحة من الفكرة حتى الإطلاق</h2>
+        </div>
+        <div id="workflow-grid" class="workflow-grid">
+          <article class="workflow-card"><div class="workflow-step">01</div><h3>فهم النشاط والمتطلبات</h3><p>نستمع لاحتياجات نشاطك التجاري ونحدد الصفحات والوظائف المطلوبة بوضوح.</p></article>
+          <article class="workflow-card"><div class="workflow-step">02</div><h3>تصميم الـ UI/UX وهيكل الصفحة</h3><p>نجهّز تصوراً منظماً يركز على سهولة القراءة وتجربة الاستخدام على الهاتف.</p></article>
+          <article class="workflow-card"><div class="workflow-step">03</div><h3>التطوير والمراجعة</h3><p>ننفذ الموقع بكود نظيف وسريع، ونراجع معك كل التفاصيل قبل الإطلاق.</p></article>
+          <article class="workflow-card"><div class="workflow-step">04</div><h3>الإطلاق والتسليم</h3><p>ننشر الموقع ونتأكد من عمله بكفاءة على الهواتف والمتصفحات المختلفة.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <span id="faq-eyebrow" class="section-eyebrow">الأسئلة الشائعة</span>
+          <h2 id="faq-title" class="section-title">إجابات مباشرة على أهم استفساراتك</h2>
+        </div>
+        <div id="faq-list" class="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>هل الأسعار المعروضة نهائية أم قابلة للتغيير؟</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>الأسعار المعروضة هي أسعار افتتاحية مبدئية لتوضيح متوسط التكلفة، ويتم تحديد السعر النهائي بدقة بعد مراجعة تفاصيل مشروعك والاتفاق على النطاق الكامل.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="contact-cta" class="section section-dark">
+      <div class="container">
+        <div class="cta-box">
+          <h2 id="cta-title">جاهز تبدأ موقع نشاطك التجاري؟</h2>
+          <p id="cta-subtitle">تواصل معنا مباشرة عبر WhatsApp أو الاتصال لمناقشة تفاصيل مشروعك وتحديد النطاق والتكلفة المناسبة.</p>
+          <div class="cta-actions">
+            <a id="cta-whatsapp" href="https://wa.me/201551205766?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20Obsidian%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A5%D9%86%D8%B4%D8%A7%D8%A1%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%20%D9%84%D9%86%D8%B4%D8%A7%D8%B7%D9%8A." target="_blank" rel="noopener noreferrer" class="btn btn-primary">تواصل عبر WhatsApp الآن</a>
+            <a id="cta-call" href="tel:01551205766" class="btn btn-outline-dark">اتصال مباشر: 01551205766</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#top" class="brand-logo">
+            <span class="brand-dot" aria-hidden="true"></span>
+            <span>Obsidian</span>
+          </a>
+          <p id="footer-tagline" class="footer-text">حلول Web Development عملية وسريعة للأنشطة التجارية في مصر</p>
+          <p id="footer-scope" class="footer-text">نخدم جميع محافظات مصر</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 id="footer-quick-links-title">روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="services.html" data-nav="services">الخدمات</a></li>
+            <li><a href="#portfolio" data-nav="portfolio">Portfolio</a></li>
+            <li><a href="pricing.html" data-nav="pricing">الباقات</a></li>
+            <li><a href="#workflow" data-nav="workflow">طريقة العمل</a></li>
+            <li><a href="#faq" data-nav="faq">الأسئلة الشائعة</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 id="footer-contact-title">تواصل معنا</h4>
+          <div id="footer-contact-list">
+            <div class="contact-row">
+              <span>رقم التواصل:</span>
+              <a href="https://wa.me/201551205766?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20Obsidian%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A5%D9%86%D8%B4%D8%A7%D8%A1%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%20%D9%84%D9%86%D8%B4%D8%A7%D8%B7%D9%8A." target="_blank" rel="noopener noreferrer" class="contact-pill">WhatsApp: <span class="font-en">01551205766</span></a>
+              <a href="tel:01551205766" class="contact-pill">اتصال</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="footer-year">2026</span> <span class="font-en">Obsidian</span> — <span id="footer-rights">جميع الحقوق محفوظة.</span></p>
+        <p id="footer-temp-note">الاسم التجاري مؤقت لحين الاعتماد النهائي.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a id="whatsapp-float" href="https://wa.me/201551205766?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20Obsidian%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A5%D9%86%D8%B4%D8%A7%D8%A1%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%20%D9%84%D9%86%D8%B4%D8%A7%D8%B7%D9%8A." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="WhatsApp">
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/data-service.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

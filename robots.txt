@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdox2028-wq.github.io/obsidian-agency/sitemap.xml
