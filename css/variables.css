@@ -1,0 +1,51 @@
+/* =========================================
+   Obsidian Fusion — Design System Variables
+   ========================================= */
+
+:root {
+  /* الألوان الأساسية */
+  --bg-dark: #09090B;
+  --bg-dark-elevated: #141418;
+  --border-dark: #27272A;
+
+  --bg-light: #F8FAFC;
+  --bg-white: #FFFFFF;
+  --border-light: #E2E8F0;
+
+  /* اللون الذهبي المميز */
+  --accent-gold: #D9A441;
+  --accent-gold-hover: #C28E2E;
+  --accent-gold-soft: rgba(217, 164, 65, 0.12);
+
+  /* ألوان النصوص */
+  --text-on-dark: #F8FAFC;
+  --text-muted-dark: #A1A1AA;
+  --text-on-light: #0F172A;
+  --text-muted-light: #475569;
+
+  /* ألوان الحالة */
+  --status-success: #059669;
+  --status-success-bg: rgba(5, 150, 105, 0.1);
+  --status-custom: #B45309;
+  --status-custom-bg: rgba(217, 164, 65, 0.15);
+  --whatsapp-green: #25D366;
+  --whatsapp-green-hover: #1EBE5D;
+
+  /* الخطوط */
+  --font-ar: 'Readex Pro', system-ui, -apple-system, sans-serif;
+  --font-en: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* المسافات والحواف */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-full: 9999px;
+
+  --container-max: 1160px;
+  --header-height: 72px;
+
+  /* الظلال والانتقالات */
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.07);
+  --transition: 0.25s ease;
+}

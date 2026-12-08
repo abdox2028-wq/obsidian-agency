@@ -1,0 +1,124 @@
+/* =========================================
+   Obsidian Fusion — Responsive Breakpoints
+   Mobile-First -> Tablet (768px) -> Desktop (1024px)
+   ========================================= */
+
+@media (min-width: 768px) {
+  .section {
+    padding-block: 80px;
+  }
+
+  .section-title {
+    font-size: 2.1rem;
+  }
+
+  .hero {
+    padding-block: 88px 96px;
+  }
+
+  .hero-title {
+    font-size: 2.75rem;
+  }
+
+  .hero-actions {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pricing-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .workflow-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .portfolio-actions {
+    flex-direction: row;
+  }
+
+  .cta-actions {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: start;
+  }
+}
+
+@media (min-width: 1024px) {
+  .menu-toggle,
+  .nav-mobile {
+    display: none !important;
+  }
+
+  .nav-desktop {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+
+  .nav-desktop a {
+    font-size: 0.94rem;
+    font-weight: 500;
+    color: var(--text-muted-dark);
+    transition: color var(--transition);
+  }
+
+  .nav-desktop a:hover,
+  .nav-desktop a.is-active {
+    color: var(--accent-gold);
+  }
+
+  .header-cta-desktop {
+    display: inline-flex;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .portfolio-card {
+    grid-template-columns: 1.05fr 1fr;
+  }
+
+  .pricing-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .workflow-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.3fr 1fr 1.2fr;
+  }
+}
+
+
+@media (min-width: 768px) {
+  html[dir="ltr"] .hero-title {
+    font-size: 3.1rem;
+  }
+
+  html[dir="ltr"] .section-title {
+    font-size: 2.35rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .services-detailed-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
